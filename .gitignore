@@ -1,0 +1,32 @@
+# Cache e arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Configurações de editores e ferramentas locais
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Arquivos temporários e logs
+*.log
+.streamlit/secrets.toml
+
+# Arquivos grandes usados localmente pelo detector
+video.mp4
+*.pt
+
+# Arquivos gerados por ferramentas de cobertura e testes
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
